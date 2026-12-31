@@ -92,8 +92,8 @@ It includes two routes: run the exact published submission, or rebuild from
 authorized raw data through Bits2Bites pretraining, IOS normalization, weak
 labels, PTv3/photo cross-validation, fixed full-867 training and retrieval assets.
 
-- [Full submission bundle: image and runtime model assets](https://drive.google.com/file/d/1K4eBy1yikNn5vnwmpTz215F-FK8_KDiU/view)
-- [Trained model weights](https://drive.google.com/file/d/1gjF4qhSN8jg0XQ_ysvf9toVUjn4hxH4a/view)
+- Full submission bundle (image and runtime model assets) — organizers only
+- [Trained model weights](https://huggingface.co/Jasper6/ODIN2026-Bite2Text-v9) (Hugging Face, manual approval required)
 - [Asset sizes, SHA-256 and exact submitted image ID](reproducibility/v9_assets.json)
 - [Validation performed and remaining limits](reproducibility/validation/README.md)
 
